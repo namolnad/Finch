@@ -1,5 +1,5 @@
 {
-  "originHash" : "ba380eadc46a3404750d60c70207d192b44c153b1938775ca84769c66bcfe928",
+  "originHash" : "92263458fc5e5cd0495ca7953b101129ff64d92d3c957487ea8c4736c5fb804f",
   "pins" : [
     {
       "identity" : "swift-argument-parser",
@@ -15,8 +15,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/mxcl/Version.git",
       "state" : {
-        "revision" : "3043fcd2a50375db76d89ff206a612471833d1c2",
-        "version" : "2.2.1"
+        "revision" : "1e7e6f818221788f7eaaefb677343ce4d8f4f5e2",
+        "version" : "2.2.4"
       }
     },
     {
@@ -24,8 +24,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/jpsim/Yams.git",
       "state" : {
-        "revision" : "a27b21e0c81c5bf42049b897a62aaf387e80f279",
-        "version" : "6.2.2"
+        "revision" : "ec58c1dfc0eed69642d2a68458449e72edcdcabf",
+        "version" : "6.4.1"
       }
     }
   ],
